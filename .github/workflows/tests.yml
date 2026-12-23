@@ -1,4 +1,3 @@
-# GitHub Actions workflow. Copy to .github/workflows/tests.yml to enable it.
 name: tests
 on: [push, pull_request]
 jobs:

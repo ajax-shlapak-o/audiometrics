@@ -14,7 +14,7 @@
 
 ## Поведінка API, яку тести на моку довести не можуть
 - [x] Item volume в As on timeline: +12 dB дає RMS і LUFS-I рівно +12.00 (REAPER 7.86, macOS, 2026-12-23).
-- [ ] Item volume: у Source file значення не змінюються.
+- [x] Item volume -54.8 dB: у Source file значення не змінюються (RMS -15.82); As on timeline дає -70.63.
 - [ ] Take volume -6 dB та take volume envelope: те саме (зафіксувати фактичну поведінку Source).
 - [ ] Фейд 50% довжини: Source не змінюється; As on timeline RMS менший.
 - [ ] Fader і FX треку не впливають на жоден режим.

@@ -85,7 +85,7 @@ Audacity > Analyze > Measure RMS. Платформи: macOS, Linux; згодом
 - Не комітити аудіозаписи й `.DS_Store`.
 
 ### Етап 7 — Windows (згодом)
-- Увімкнути CI (`docs/ci-tests.yml` → `.github/workflows/tests.yml`, там є Windows); пройти чек-лист у REAPER: кирилиця в шляхах, довгі шляхи, діалог збереження.
+- CI (`.github/workflows/tests.yml`) ганяє тести на Linux, macOS і Windows; пройти чек-лист у REAPER: кирилиця в шляхах, довгі шляхи, діалог збереження.
 
 ## Як запускати тести
 ```sh
